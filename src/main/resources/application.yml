@@ -1,0 +1,20 @@
+spring:
+  application:
+    name: agent-demo
+
+langchain4j:
+  open-ai:
+    chat-model:
+      api-key: ${OPENAI_API_KEY:none}
+      model-name: gpt-4o-mini
+      temperature: 0.3
+      log-requests: true
+      log-responses: true
+
+server:
+  port: 8080
+
+logging:
+  level:
+    dev.langchain4j: DEBUG
+    com.demo.agent: DEBUG
